@@ -9,3 +9,12 @@ Tema projekta: Aplikacija za upravljanje nastavnim materijalima
 3. Da li je potrebno implementirati search funkcionalnost (po nazivu materijala npr), kako korisnik ne bi morao scrollovati do odredjenog materijala?
 4. Da li je potrebno napraviti registraciju korisnika, ili cemo imati fixan broj korisnika (rucno unesenih u bazu)?
 5. Da li korisnik ima pravo da mijenja svoju lozinku?
+
+Odgovori:
+1. Da. Da. Klikom na materijal, neka se vrši download tog materijala. Ako je u pitanju link na internet, klikom na link treba da se otvori default pretraživač.
+2. Materijale bi trebalo razvrstavati po predmetima. To bi bilo poželjno.
+3. Da
+4. Neka imamo fiksan broj korisnika. Od kojih postoji i gost koji može samo pregledati content, a ostali korisnici neka budu profesori/administratori.
+5. Nije nužno implementovati, ali DA.
+
+Tarik Sijerčić
